@@ -1,6 +1,6 @@
 Home 
 * Data Science
-  * [SEC Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/SEC-Bot)
+  * [LSTM Advanced Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/SEC-Bot)
   * Investment Bot
 * Data Analytics 
   * [PIWIK Pro](https://github.com/mvoggel/mvoggel.github.io/wiki/PIWIK-Pro)
