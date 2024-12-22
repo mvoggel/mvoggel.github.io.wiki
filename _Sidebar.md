@@ -1,7 +1,7 @@
 Home 
 * Data Science
   * [LSTM Advanced Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/LSTM-Advanced-Bot)
-  * Investment Bot
+  * [Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Investment-Bot)
 * Data Analytics 
   * [PIWIK Pro](https://github.com/mvoggel/mvoggel.github.io/wiki/PIWIK-Pro)
   * PERT Analyses 
