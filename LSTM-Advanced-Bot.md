@@ -11,7 +11,8 @@ Evaluated model performance using mean squared error (MSE) and root mean squared
 Collected and preprocessed data from Yahoo Finance.
 Built an LSTM model to analyze sequential stock price data.
 Automated rebalancing using Alpaca API and Python scripts triggered via Windows Task Scheduler.
-Results/Screenshots/Conclusions:
+
+## Results/Screenshots/Conclusions:
 
 Model achieved consistent predictions for short-term trends.
 Reduced human intervention in portfolio management.
