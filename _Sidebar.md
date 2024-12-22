@@ -1,6 +1,6 @@
 Home 
 * Data Science
-  * SEC Bot 
+  * [SEC Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/SEC-Bot)
   * Investment Bot
 * Data Analytics 
   * PIWIK Pro
