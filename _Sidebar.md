@@ -1,4 +1,4 @@
-Home 
+[https://github.com/mvoggel/mvoggel.github.io/wiki](Home) 
 * Data Science
   * [LSTM Advanced Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/LSTM-Advanced-Bot)
   * [Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Investment-Bot)
