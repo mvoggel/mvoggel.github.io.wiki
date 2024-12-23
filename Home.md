@@ -33,6 +33,3 @@ Building tools to uncover the truth in data. These projects combine automation, 
 
 ### Start Exploring
 Ready to dive into the details? Click on a project to learn more about my process, technical write-ups, and the results that drive innovation.
-
-[View All Projects](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#)
-Feel free to tweak this further! It positions your work as a showcase of technical skills and outcomes, tailored to impress prospective employers or collaborators.
