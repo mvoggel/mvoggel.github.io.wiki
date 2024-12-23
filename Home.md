@@ -7,17 +7,20 @@ Turning data into actionable insights. From predictive algorithms to automated t
 
 [LSTM Advanced Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): A cutting-edge bot using deep learning to forecast stock trends and automate trades.
 [Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Automating portfolio management with Random Forest models and Alpaca API integrations.
+
 2. Data Analytics
 Empowering decision-making through data. These projects demonstrate my expertise in tracking user behavior, visualizing data, and optimizing workflows.
 
 [PIWIK Pro Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Transitioned from Google Analytics to PIWIK Pro, improving tracking and reporting capabilities.
 [PERT Analyses](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Optimized project timelines using Program Evaluation and Review Techniques.
 [Jupyter Notebooks](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Built predictive models for financial volatility forecasting.
+
 3. Web Development
 Crafting dynamic and scalable web solutions. My development work spans CMS migrations, API integrations, and creating tools that simplify complex workflows.
 
 [Sitecore CMS Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Modernized a legacy CMS for improved scalability and content management.
 [Online Bookstore DB](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Designed a relational database for seamless inventory and sales operations.
+
 4. Digital Forensics
 Building tools to uncover the truth in data. These projects combine automation, analysis, and anomaly detection to strengthen incident response and investigations.
 
