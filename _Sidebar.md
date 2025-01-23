@@ -1,6 +1,6 @@
 # [Home](https://github.com/mvoggel/mvoggel.github.io/wiki)
 * Data Science
-  * [LSTM Advanced Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/LSTM-Advanced-Bot)
+  * [LSTM Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/LSTM-Investment-Bot)
   * [Alpaca Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Investment-Bot-%E2%80%90-Random-Forest-Algorithm)
 * Data Analytics 
   * [PIWIK Pro](https://github.com/mvoggel/mvoggel.github.io/wiki/PIWIK-Pro)
