@@ -3,6 +3,8 @@ A long short-term memory (LSTM)-based bot designed to predict stock trends and a
 
 ## Technical Write-Up:
 
+### [You can access a copy of my code here!](https://github.com/mvoggel/LSTM-Stocks)
+
 Developed using Python with TensorFlow and Keras for deep learning.
 Implemented time-series forecasting techniques to predict stock prices and calculate metrics such as Moving Average (MA50) and Relative Strength Index (RSI).
 Evaluated model performance using mean squared error (MSE) and root mean squared error (RMSE).
