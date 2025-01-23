@@ -8,7 +8,7 @@ Turning data into actionable insights. From predictive algorithms to automated t
 
 [LSTM Advanced Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): A cutting-edge bot using deep learning to forecast stock trends and automate trades.
 
-[Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Automating portfolio management with Random Forest models and Alpaca API integrations.
+[Alpaca Trading - Investment Bot (Random Forest Algorithm)](https://github.com/mvoggel/mvoggel.github.io/wiki/Investment-Bot-%E2%80%90-Random-Forest-Algorithm): Automating portfolio management with Random Forest models and Alpaca API integrations.
 
 2. Data Analytics
 
