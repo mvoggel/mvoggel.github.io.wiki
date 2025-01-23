@@ -14,27 +14,27 @@ Turning data into actionable insights. From predictive algorithms to automated t
 
 Empowering decision-making through data. These projects demonstrate my expertise in tracking user behavior, visualizing data, and optimizing workflows.
 
-[PIWIK Pro Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Transitioned from Google Analytics to PIWIK Pro, improving tracking and reporting capabilities.
+> [PIWIK Pro Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Transitioned from Google Analytics to PIWIK Pro, improving tracking and reporting capabilities.
 
-[PERT Analyses](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Optimized project timelines using Program Evaluation and Review Techniques.
+> [PERT Analyses](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Optimized project timelines using Program Evaluation and Review Techniques.
 
-[Jupyter Notebooks](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Built predictive models for financial volatility forecasting.
+> [Jupyter Notebooks](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Built predictive models for financial volatility forecasting.
 
 3. Web Development
 
 Crafting dynamic and scalable web solutions. My development work spans CMS migrations, API integrations, and creating tools that simplify complex workflows.
 
-[Sitecore CMS Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Modernized a legacy CMS for improved scalability and content management.
+> [Sitecore CMS Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Modernized a legacy CMS for improved scalability and content management.
 
-[Online Bookstore DB](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Designed a relational database for seamless inventory and sales operations.
+> [Online Bookstore DB](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Designed a relational database for seamless inventory and sales operations.
 
 4. Digital Forensics
 
 Building tools to uncover the truth in data. These projects combine automation, analysis, and anomaly detection to strengthen incident response and investigations.
 
-[Log Analysis Tool](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Developed a Python-based CLI tool for automated log parsing and summarization.
+> [Log Analysis Tool](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Developed a Python-based CLI tool for automated log parsing and summarization.
 
-[Forensics Dashboard](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Visualized system anomalies and performance metrics for in-depth insights.
+> [Forensics Dashboard](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Visualized system anomalies and performance metrics for in-depth insights.
 ### Why This Portfolio?
 **Diverse Expertise:** A blend of machine learning, analytics, and web development.
 
