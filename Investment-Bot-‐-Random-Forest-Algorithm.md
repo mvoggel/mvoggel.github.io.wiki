@@ -8,6 +8,7 @@ Automated daily operations through Task Scheduler.
 Implemented preemptive wash trade prevention and fractional order adjustments. This would be to be in accordance with trading compliance, and would serve to better simulate a real trading bot. 
 ## Implementation:
 
+### [You can access a copy of my code here!](https://github.com/mvoggel/alpaca-trading/tree/main/investment_bot)
 Daily script fetches market data, trains the Random Forest model, and rebalances portfolios.
 Incorporated MA50 and RSI as key indicators.
 Used Python logging for error handling and tracking performance. 
