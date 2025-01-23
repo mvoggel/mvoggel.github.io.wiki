@@ -1,5 +1,5 @@
 # Overview:
-A long short-term memory (LSTM)-based bot designed to predict stock trends and automate investments by learning from historical data and patterns in stock movements. The bot integrates with APIs like Yahoo Finance and Alpaca to fetch data and execute trades.
+A long short-term memory (LSTM)-based bot designed to predict stock trends and automate investments by learning from historical data and patterns in stock movements. They are stored in recurrent neural networks that contain the separate sources of data I used in this model. The bot integrates with APIs like Yahoo Finance and Alpaca to fetch data and execute trades, and learns to improve over time.
 
 ## Technical Write-Up:
 
