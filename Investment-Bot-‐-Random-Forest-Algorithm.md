@@ -11,7 +11,9 @@ Implemented preemptive wash trade prevention and fractional order adjustments. T
 Daily script fetches market data, trains the Random Forest model, and rebalances portfolios.
 Incorporated MA50 and RSI as key indicators.
 Used Python logging for error handling and tracking performance. 
-All code is written utilizing python and its libraries** sklearn, pandas, yfinance, and the alpaca_trade_api**
+Code used: Python 
+Libraries: **sklearn, pandas, yfinance, and the alpaca_trade_api**
+
 ## Results/Screenshots/Conclusions:
 
 Successfully executed trades on Alpaca’s paper trading account on a daily basis (runs at 9am). This will rebalance itself accordingly based on previous year's marketing data. If nothing is needed, it will automatically quit the execution. 
