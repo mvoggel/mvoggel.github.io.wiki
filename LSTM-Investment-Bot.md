@@ -34,7 +34,6 @@ Collected and preprocessed data from Yahoo Finance.
 Built an LSTM model to analyze sequential stock price data.
 Automated rebalancing using Alpaca API and Python scripts triggered via Windows Task Scheduler.
 
-## Results/Screenshots/Conclusions:
 
 ```mermaid
 graph LR;
@@ -70,6 +69,9 @@ graph LR;
     style N fill:#ffcc00,stroke:#333,stroke-width:2px;
     style Data_Collection fill:#e3f2fd,stroke:#333,stroke-width:2px;
 ```
+
+
+## Results/Screenshots/Conclusions:
 
 Model achieved consistent predictions for short-term trends.
 Reduced human intervention in portfolio management.
