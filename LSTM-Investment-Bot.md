@@ -8,6 +8,26 @@ A long short-term memory (LSTM)-based bot designed to predict stock trends and a
 Developed using Python with TensorFlow and Keras for deep learning.
 Implemented time-series forecasting techniques to predict stock prices and calculate metrics such as Moving Average (MA50) and Relative Strength Index (RSI).
 Evaluated model performance using mean squared error (MSE) and root mean squared error (RMSE).
+
+```OUTLINE OF TOOL:
+
+investment_bot/ 
+│
+├── pycache/
+│
+├── data_loader.py    # Fetches stock data using Yahoo Finance API, stores in DataFrame
+├── feature_engineering.py     # Executes features like pulling SEC data, news, and macro trends, stores in neurons
+├── main.py         # Orchestrates pipeline: loads data, builds LSTM, trains, predicts stock prices, and outputs results sequentially
+├── model.py          # Builds, trains, and predicts stock prices using an LSTM neural network
+├── config.py             # Configuration file
+├── utils.py             #  Merges and scales stock data for unified analysis across multiple sources.
+├── requirements.txt          # Dependencies file
+└── README.md                 # Project documentation and roadmap
+```
+
+
+
+
 ## Implementation:
 
 Collected and preprocessed data from Yahoo Finance.
