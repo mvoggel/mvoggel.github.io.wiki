@@ -36,6 +36,41 @@ Automated rebalancing using Alpaca API and Python scripts triggered via Windows 
 
 ## Results/Screenshots/Conclusions:
 
+```mermaid
+graph LR;
+    A[Start] -->|Load Symbols| B[Define stock symbols]
+
+    subgraph Data_Collection[Data Collection]
+        B -->|Fetch Stock Data| C[Get stock prices from yfinance]
+        B -->|Fetch Features| D[Get SEC, Sentiment, Macro data]
+    end
+
+    C -->|Merge Data| E[Merge Stock Data with Features]
+    D -->|Merge Data| E
+
+    E -->|Scale and Split Data| F[Normalize and Train-Test Split]
+
+    %% Force Snaking to Second Row Using Reversed Links
+    F --> G[Create 60-day LSTM sequences]
+    G --> H[Define LSTM Layers]
+    H --> I[Train LSTM for Each Stock]
+
+    %% Snaking Back to Left Side
+    I --> J[Predict Stock Prices]
+    J --> K[Convert Back to Real Prices]
+    K --> L[Compare Predictions vs Actual]
+
+    %% Reverse direction explicitly
+    L -.->|Loop Back| F
+
+    %% End connection
+    L --> N[End]
+
+    style A fill:#ffcc00,stroke:#333,stroke-width:2px;
+    style N fill:#ffcc00,stroke:#333,stroke-width:2px;
+    style Data_Collection fill:#e3f2fd,stroke:#333,stroke-width:2px;
+```
+
 Model achieved consistent predictions for short-term trends.
 Reduced human intervention in portfolio management.
 Visualized performance metrics and model predictions using Matplotlib.
