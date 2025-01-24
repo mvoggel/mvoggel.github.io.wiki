@@ -2,17 +2,15 @@
 Explore a curated selection of technical projects that highlight my expertise in **data science, web development, data analytics, and digital forensics**. Each project represents a blend of problem-solving, technical acumen, and a drive to deliver impactful results. Whether you're looking for advanced machine learning models, system automation, or in-depth data tracking solutions, this portfolio has something for you.
 
 ## My Work
-1. Data Science
-
-Turning data into actionable insights. From predictive algorithms to automated trading bots, these projects showcase my ability to harness machine learning and advanced analytics.
+`DATA SCIENCE` Turning data into actionable insights. From predictive algorithms to automated trading bots, these projects showcase my ability to harness machine learning and advanced analytics.
 
 > [LSTM Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/LSTM-Investment-Bot): A portfolio management bot using deep learning (LTSM algorithm, Neural Networks)to forecast stock trends and automate trades.
 
 > [Alpaca Trading - Investment Bot (Random Forest Algorithm)](https://github.com/mvoggel/mvoggel.github.io/wiki/Investment-Bot-%E2%80%90-Random-Forest-Algorithm): Automating portfolio management with Random Forest models and Alpaca API integrations. This runs every day, and has shown a 5% ROI over the past few months.
 
-2. Data Analytics
+<br>
 
-Empowering decision-making through data. These projects demonstrate my expertise in tracking user behavior, visualizing data, and optimizing workflows.
+`DATA SCIENCE` Empowering decision-making through data. These projects demonstrate my expertise in tracking user behavior, visualizing data, and optimizing workflows.
 
 > [PIWIK Pro Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Transitioned from Google Analytics to PIWIK Pro, improving tracking and reporting capabilities.
 
@@ -20,27 +18,21 @@ Empowering decision-making through data. These projects demonstrate my expertise
 
 > [Jupyter Notebooks](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Built predictive models for financial volatility forecasting.
 
-3. Web Development
+<br> 
 
-Crafting dynamic and scalable web solutions. My development work spans CMS migrations, API integrations, and creating tools that simplify complex workflows.
+`WEB DEVELOPMENT`Crafting dynamic and scalable web solutions. My development work spans CMS migrations, API integrations, and creating tools that simplify complex workflows.
 
 > [Sitecore CMS Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Modernized a legacy CMS for improved scalability and content management.
 
 > [Online Bookstore DB](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Designed a relational database for seamless inventory and sales operations.
 
-4. Digital Forensics
 
-Building tools to uncover the truth in data. These projects combine automation, analysis, and anomaly detection to strengthen incident response and investigations.
+<br> 
+
+`DIGITAL FORENSICS` Building tools to uncover the truth in data. These projects combine automation, analysis, and anomaly detection to strengthen incident response and investigations.
 
 > [Log Analysis Tool](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Developed a Python-based CLI tool for automated log parsing and summarization.
 
 > [Forensics Dashboard](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Visualized system anomalies and performance metrics for in-depth insights.
-### Why This Portfolio?
-**Diverse Expertise:** A blend of machine learning, analytics, and web development.
 
-**Hands-On Skills:** From APIs to data pipelines, every project showcases practical implementation.
 
-**Impact-Driven Results:** Each project is designed to solve real-world problems and deliver measurable outcomes.
-
-### Start Exploring
-Ready to dive into the details? Click on a project to learn more about my process, technical write-ups, and the results that drive innovation.
