@@ -1,8 +1,8 @@
 # My Project Portfolio
-Explore a curated selection of technical projects that highlight my expertise in **data science, web development, data analytics, and digital forensics**. Each project represents a blend of problem-solving, technical acumen, and a drive to deliver impactful results. Whether you're looking for advanced machine learning models, system automation, or in-depth data tracking solutions, this portfolio has something for you.
+Explore a selection of technical projects that highlight my expertise in **data science, web development, data analytics, and digital forensics**. Each project represents a blend of problem-solving, technical acumen, and a drive to deliver impactful results. Whether you're looking for advanced machine learning models, system automation, or in-depth data tracking solutions, you can check it out below.
 
-## My Work
-`DATA SCIENCE` Turning data into actionable insights. From predictive algorithms to automated trading bots, these projects showcase my ability to harness machine learning and advanced analytics.
+## `Data Science` 
+Turning data into actionable insights. From predictive algorithms to automated trading bots, these projects showcase my ability to harness machine learning and advanced analytics.
 
 > [LSTM Investment Bot](https://github.com/mvoggel/mvoggel.github.io/wiki/LSTM-Investment-Bot): A portfolio management bot using deep learning (LTSM algorithm, Neural Networks)to forecast stock trends and automate trades.
 
@@ -10,7 +10,8 @@ Explore a curated selection of technical projects that highlight my expertise in
 
 <br>
 
-`DATA SCIENCE` Empowering decision-making through data. These projects demonstrate my expertise in tracking user behavior, visualizing data, and optimizing workflows.
+##`Data Analytics` 
+Empowering decision-making through data. These projects demonstrate my expertise in tracking user behavior, visualizing data, and optimizing workflows.
 
 > [PIWIK Pro Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Transitioned from Google Analytics to PIWIK Pro, improving tracking and reporting capabilities.
 
@@ -20,7 +21,8 @@ Explore a curated selection of technical projects that highlight my expertise in
 
 <br> 
 
-`WEB DEVELOPMENT`Crafting dynamic and scalable web solutions. My development work spans CMS migrations, API integrations, and creating tools that simplify complex workflows.
+##`Web Development`
+Crafting dynamic and scalable web solutions. My development work spans CMS migrations, API integrations, and creating tools that simplify complex workflows.
 
 > [Sitecore CMS Migration](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Modernized a legacy CMS for improved scalability and content management.
 
@@ -29,7 +31,8 @@ Explore a curated selection of technical projects that highlight my expertise in
 
 <br> 
 
-`DIGITAL FORENSICS` Building tools to uncover the truth in data. These projects combine automation, analysis, and anomaly detection to strengthen incident response and investigations.
+## `Digital Forensics` 
+Building tools to uncover the truth in data. These projects combine automation, analysis, and anomaly detection to strengthen incident response and investigations.
 
 > [Log Analysis Tool](https://github.com/mvoggel/mvoggel.github.io/wiki/Home/_edit#): Developed a Python-based CLI tool for automated log parsing and summarization.
 
