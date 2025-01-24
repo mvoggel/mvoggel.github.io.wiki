@@ -26,13 +26,61 @@ investment_bot/
 ```
 
 
-
+---
 
 ## Implementation:
+Applying **Long Short-Term Memory (LSTM) neural networks** for time-series forecasting of stock prices, integrating historical data, financial indicators, and market sentiment into a structured pipeline.
 
-Collected and preprocessed data from Yahoo Finance.
-Built an LSTM model to analyze sequential stock price data.
-Automated rebalancing using Alpaca API and Python scripts triggered via Windows Task Scheduler.
+### **1️⃣ Data Collection & Preprocessing**  
+- **Stock Data**: Retrieved via `yfinance` (daily close prices).  
+- **Feature Engineering**: Placeholder for **SEC filings, sentiment, and macroeconomic data**.  
+- **Normalization**: **MinMax scaling** maps price values to **[0,1]**.  
+- **Time-Series Framing**: Creates **60-day rolling windows** for training.  
+
+  >`X_t = {P_{t-60}, P_{t-59}, ..., P_t} → Y_{t+1} = P_{t+1}`
+
+
+### **2️⃣ LSTM Model**   
+- Two LSTM Layers (50 units each) → Captures sequential dependencies.
+- Dense Layers → Fully connected layers map hidden states to predictions.
+- Loss Function → Mean Squared Error (MSE) minimizes deviation from true prices.
+- Optimizer → Adam optimizer with adaptive learning rate.
+
+  >`model = Sequential([
+LSTM(50, return_sequences=True, input_shape=(60, num_features)),
+LSTM(50, return_sequences=False),Dense(25), Dense(1)
+])
+model.compile(optimizer='adam', loss='mean_squared_error')`
+
+### **3️⃣ Training & Prediction**
+- Train-Test Split: 80% train, 20% test.
+- Sliding Window Prediction: Rolling 60-day inputs → next-day price outputs.
+- Inverse Scaling: Converts predictions back to actual price values.
+
+> `real_predictions = scaler.inverse_transform(predictions)`
+
+### **4️⃣ Model Evaluation & Future Enhancements**  
+- **Metrics**: **Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and directional accuracy**.  
+
+The **MSE formula** is:
+
+$$ MSE = \frac{1}{n} \sum_{i=1}^{n} (Y_i - \hat{Y}_i)^2 $$
+
+where:  
+- \( Y _i_ \) = Actual stock price at time **i**  
+- \(Y^_i_ \) = Predicted stock price at time **i**  
+- \( n \) = Total number of predictions  
+
+The **RMSE formula** is just the square root of MSE, measuring error in the same units as stock prices.  
+
+
+--- 
+
+ 
+Next Steps:
+Dropout regularization for overfitting control.
+Hyperparameter tuning (batch size, sequence length).
+Multivariate modeling (adding sentiment & macroeconomic data).
 
 
 ```mermaid
