@@ -23,6 +23,7 @@ Successfully executed trades on Alpaca’s paper trading account on a daily basi
 Demonstrated profitability in backtesting (~5% ROI over 3 months of consistently running!) 
 Added live reporting and visualization for decision transparency, will be added in a separate wiki. 
 
-![Alpaca Trading API Trades](https://github.com/mvoggel/mvoggel.github.io/blob/main/images/investment_bot_rf_alpaca.png width="500")
-![Batch Screenshot](https://github.com/mvoggel/mvoggel.github.io/blob/main/images/investment_bot_rf.png)
+<img src="https://github.com/mvoggel/mvoggel.github.io/blob/main/images/investment_bot_rf_alpaca.png" alt="Alpaca Trading API Trades" width="45%" style="border: 2px solid black;">
+
+<img src="https://github.com/mvoggel/mvoggel.github.io/blob/main/images/investment_bot_rf.png" alt="Batch Screenshot" width="35%" style="border: 2px solid black;">
 
