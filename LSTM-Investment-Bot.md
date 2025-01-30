@@ -124,3 +124,5 @@ graph LR;
 Model achieved consistent predictions for short-term trends.
 Reduced human intervention in portfolio management.
 Visualized performance metrics and model predictions using Matplotlib.
+
+
