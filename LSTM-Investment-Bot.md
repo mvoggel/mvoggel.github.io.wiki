@@ -125,4 +125,9 @@ Model achieved consistent predictions for short-term trends.
 Reduced human intervention in portfolio management.
 Visualized performance metrics and model predictions using Matplotlib.
 
+![](https://github.com/mvoggel/mvoggel.github.io/blob/main/images/AAPL_prediction.png)
+![](https://github.com/mvoggel/mvoggel.github.io/blob/main/images/GOOGL_prediction.png)
+![](https://github.com/mvoggel/mvoggel.github.io/blob/main/images/all_stocks_prediction.png)
 
+Output of MSE,RMSE, MAPE, and Directional Accuracy: 
+![](https://github.com/mvoggel/mvoggel.github.io/blob/main/images/performance.png)
