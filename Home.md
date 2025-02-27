@@ -1,5 +1,5 @@
 # My Project Portfolio
-Explore a selection of technical projects that highlight my expertise in **data science, web development, data analytics, and digital forensics**. Each project represents a blend of problem-solving, technical acumen, and a drive to deliver impactful results. Whether you're looking for advanced machine learning models, system automation, or in-depth data tracking solutions, you can check it out below.
+Explore a selection of technical projects that highlight my expertise in **project management, web development, data analytics, and data science**. Each project represents a blend of problem-solving, technical acumen, and a drive to deliver impactful results. Whether you're looking for advanced machine learning models, system automation, or in-depth data tracking solutions, you can check it out below.
 
 ## `Data Science` 
 Turning data into actionable insights. From predictive algorithms to automated trading bots, these projects showcase my ability to harness machine learning and advanced analytics.
